@@ -1,0 +1,47 @@
+[
+  {
+    "label": "current-clob",
+    "implementation": "0xB09CC4Db522d8fB7C23399E7A49dAf1357c72d5F",
+    "name": "OnchainCLOB",
+    "compiler": "v0.8.30+commit.73712a01",
+    "verified_at": "2026-03-05T10:35:05.925147Z",
+    "file_count": 38,
+    "blockscout_url": "https://explorer.etherlink.com/address/0xB09CC4Db522d8fB7C23399E7A49dAf1357c72d5F?tab=contract"
+  },
+  {
+    "label": "older-clob-2025-07",
+    "implementation": "0xF61198E78BcA8565206EAB9B46cF645B886887eC",
+    "name": "OnchainCLOB",
+    "compiler": "v0.8.28+commit.7893614a",
+    "verified_at": "2025-07-29T07:56:21.485592Z",
+    "file_count": 29,
+    "blockscout_url": "https://explorer.etherlink.com/address/0xF61198E78BcA8565206EAB9B46cF645B886887eC?tab=contract"
+  },
+  {
+    "label": "older-clob-2025-02",
+    "implementation": "0x6c82301bA687F5eaBca7A13824620D1652Eff220",
+    "name": "OnchainCLOB",
+    "compiler": "v0.8.28+commit.7893614a",
+    "verified_at": "2025-02-18T20:30:07.506716Z",
+    "file_count": 29,
+    "blockscout_url": "https://explorer.etherlink.com/address/0x6c82301bA687F5eaBca7A13824620D1652Eff220?tab=contract"
+  },
+  {
+    "label": "lp-manager",
+    "implementation": "0x17E01285f9a43Ad016099836Ad78CfA48B01dB4a",
+    "name": "LPManager",
+    "compiler": "v0.8.30+commit.73712a01",
+    "verified_at": "2026-03-05T09:08:45.752763Z",
+    "file_count": 60,
+    "blockscout_url": "https://explorer.etherlink.com/address/0x17E01285f9a43Ad016099836Ad78CfA48B01dB4a?tab=contract"
+  },
+  {
+    "label": "current-trie",
+    "implementation": "0xC4b80407FF7ff61a372463A3A39Cb672eF891de5",
+    "name": "Trie",
+    "compiler": "v0.8.30+commit.73712a01",
+    "verified_at": "2026-04-20T15:26:07.933490Z",
+    "file_count": 3,
+    "blockscout_url": "https://explorer.etherlink.com/address/0xC4b80407FF7ff61a372463A3A39Cb672eF891de5?tab=contract"
+  }
+]
